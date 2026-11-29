@@ -1,0 +1,49 @@
+{
+ "case_no": "005",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: GameRant 24 Nov, NoobFeed 28 Nov, HappyGamer 28 Nov 2026",
+ "slides": [
+  {
+   "img": "Ambrosia_02",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: PLAYER-REPORTED",
+   "section": "THE CASE",
+   "title": "She cries through\nyour car radio.",
+   "body": "Players say a ghost haunts the back roads of Leonida. They call her La Llorona."
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE ROAD",
+   "section": "THE CLUE",
+   "title": "Lummox County.\n1 AM to 4 AM.",
+   "body": "Guides point to the road just north of Bret's Killtelligence Provisions. Split up with your partner and drive there alone, slowly.",
+   "evidence": {
+    "head": "GUIDES AGREE",
+    "text": "SHE WON'T APPEAR WITH YOUR PARTNER"
+   }
+  },
+  {
+   "img": "Vice_City_22",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE CRY",
+   "section": "THE TURN",
+   "title": "Your car dies.\nThen she crawls.",
+   "body": "Guides say the car fails and a woman crawls across the road, then vanishes. Step out, use Call Out, and her cry plays from the radio.",
+   "highlight": "Then get back in the car."
+  },
+  {
+   "img": "Ambrosia_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: OPEN CASE",
+   "section": "THE PAYOFF",
+   "title": "No reward.\nJust the scare.",
+   "body": "One guide says the car stays haunted afterwards. Another says she is gone for good. Nobody reports a prize.",
+   "cta": "Send this to the friend who drives alone at night."
+  }
+ ]
+}
