@@ -220,3 +220,20 @@ REELS.update({
             dict(say="Send this to the friend you'd out-fish.", big="Send this to\nyour fishing rival", img="Port_Gellhorn_06", fx=0.5),
         ]),
 })
+
+# ---- 9A stealth base infiltration, fact-checked 29 Nov 2026 ----
+# Viral clip: @noraneko_0826 on X, 27 Nov 2026 (not reused; idea only). Location: Mile Zero Air Station,
+# Goose Key (MotorBiscuit/Yahoo 21 Nov 2026; SVG 24 Nov 2026). Controls: crouch Circle, R2 at Grab, tap Square
+# (NerdsChalk; NoobFeed 19 Nov 2026: hold R2 + tap Square from behind). Detection meter -> break line of sight (PPE.pl).
+REELS.update({
+    "9A": dict(
+        slug="sneak_into_the_base", status="FOUND BY PLAYERS", bpm=104,
+        lines=[
+            dict(say="Sneak into GTA 6's military base.", big="Sneak into the\nmilitary base", img="Jason_Duval_10", fx=0.62),
+            dict(say="A player in Japan went viral doing it.", key="viral", img="Lucia_Caminos_10", fx=0.55, tag="FOUND BY PLAYERS"),
+            dict(say="Mile Zero, on Goose Key.", key="Goose", img="Leonida_Keys_03", fx=0.3),
+            dict(say="Crouch with Circle. Get behind a guard.", key="behind", img="Lucia_Caminos_04", fx=0.18),
+            dict(say="At Grab, hold R2 and tap Square.", key="Grab,", img="Jason_Duval_07", fx=0.5),
+            dict(say="Send this to your guns-blazing friend.", big="Send this to\nthe guns-blazing\nfriend", img="Jason_Duval_19", fx=0.5),
+        ]),
+})
