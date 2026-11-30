@@ -1,0 +1,38 @@
+{
+ "case_no": "006",
+ "status": "Reported by press.",
+ "sources": "Sources: KeenGamer, GameBeacon, Joking Joystick, 30 Nov 2026",
+ "slides": [
+  {
+   "img": "Vice_City_17", "fx": 0.5, "fy": 0.5,
+   "label": "STATUS: PATCHED TODAY",
+   "section": "THE CASE",
+   "title": "The cops who\nsaw nothing.",
+   "body": "No witnesses. Still wanted. GTA 6's new update says that was a bug."
+  },
+  {
+   "img": "Vice_City_08", "fx": 0.5, "fy": 0.5,
+   "label": "EXHIBIT A: THE NOTES",
+   "section": "THE EVIDENCE",
+   "title": "Update 1.003.000.\nOut 30 Nov.",
+   "body": "Title update 930.087.001 hit PS5 and Xbox Series X|S. It's all fixes, no new content. Wanted levels made the list.",
+   "evidence": {"head": "WANTED LEVELS, PER KEENGAMER", "text": "NO LONGER TRIGGER WITH NO WITNESSES"}
+  },
+  {
+   "img": "Vice_City_09", "fx": 0.5, "fy": 0.6,
+   "label": "EXHIBIT B: THE JUMPS",
+   "section": "THE TURN",
+   "title": "Your stunt jumps\nfinally count.",
+   "body": "Jumps that failed to register now count, which unblocks the completion reward. Catering Truck showing up twice? Reboot after updating.",
+   "highlight": "Re-check your stunt jump list."
+  },
+  {
+   "img": "Leonida_Keys_07", "fx": 0.5, "fy": 0.5,
+   "label": "VERDICT: CASE CLOSED",
+   "section": "THE PAYOFF",
+   "title": "Also fixed: the\nforever-sweaty bug.",
+   "body": "Plus scuba oxygen running out, BuckMe interest not paying, and Jason losing Lucia's clothes bag.",
+   "cta": "Send this to the friend stuck on Catering Truck."
+  }
+ ]
+}
