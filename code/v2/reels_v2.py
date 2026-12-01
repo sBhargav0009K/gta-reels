@@ -304,3 +304,19 @@ REELS.update({
 })
 # 8E cut to <= 13 s (1 Dec 2026): drop the single-source fisheye-filter line.
 del REELS["8E"]["lines"][4]
+
+# ---- 11A story + transformation test (user's "storytelling ladder", 1 Dec 2026) ----
+# Structure: setup -> problem -> turn -> transformation (same place, different result) -> send.
+# Facts: Mile Zero Air Station on Goose Key, stealth controls (see 9A sources).
+REELS.update({
+    "11A": dict(
+        slug="guns_blazing_vs_ghost", status="FOUND BY PLAYERS", bpm=104,
+        lines=[
+            dict(say="You run into the military base, guns blazing.", big="You go in\nguns blazing", img="Grassrivers_03", fx=0.5),
+            dict(say="You don't make it past the gate.", key="gate.", img="Vice_City_22", fx=0.5),
+            dict(say="So try it the quiet way.", key="quiet", img="Lucia_Caminos_10", fx=0.5, tag="FOUND BY PLAYERS"),
+            dict(say="Crouch. Get behind a guard. Grab.", key="Grab.", img="Lucia_Caminos_04", fx=0.2),
+            dict(say="Same base. Nobody saw you.", big="Same base.\nNobody saw you.", img="Jason_Duval_10", fx=0.62),
+            dict(say="Send this to your guns-blazing friend.", key="guns-blazing", img="Leonida_Keys_01", fx=0.6),
+        ]),
+})
