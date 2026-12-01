@@ -109,7 +109,7 @@ REELS.update({
             dict(say="In GTA 6, the cops are looking for your shirt.", big="The cops are\nlooking for\nyour shirt", img="Vice_City_17", fx=0.5),
             dict(say="Wanted levels now come with Heat clues.", key="Heat", img="Vice_City_17", fx=0.15, move="r", tag="REPORTED IN PREVIEWS"),
             dict(say="Cameras, your face, your car, and your clothes.", key="clothes.", img="Vice_City_09", fx=0.5),
-            dict(say="Change your outfit, and that clue drops off.", key="outfit,", img="Lucia_Caminos_08", fx=0.5),
+            dict(say="Change your outfit, and that clue drops off.", key="outfit,", img="Boobie_Ike_01", fx=0.62),
             dict(say="Ditch the car too, and walk away calm.", key="calm.", img="Vice_City_22", fx=0.5),
             dict(say="Send this to your getaway driver.", big="Send this to\nyour getaway\ndriver", img="Vice_City_10", fx=0.4),
         ]),
@@ -235,5 +235,21 @@ REELS.update({
             dict(say="Crouch with Circle. Get behind a guard.", key="behind", img="Lucia_Caminos_04", fx=0.18),
             dict(say="At Grab, hold R2 and tap Square.", key="Grab,", img="Jason_Duval_07", fx=0.5),
             dict(say="Send this to your guns-blazing friend.", big="Send this to\nthe guns-blazing\nfriend", img="Jason_Duval_19", fx=0.5),
+        ]),
+})
+
+# ---- 9B Don't die with cash on you (Warning hook), fact-checked 1 Dec 2026 ----
+# Pocket cash lost when Wasted or Busted: PowerPyx "Buck Me" walkthrough (Nov 2026); 6estrellas BuckMe guide (Nov 2026);
+# GameBrief (28 Nov 2026) quoting the in-game Help screen "You can lose all your pocket cash if you're wasted or busted".
+# BuckMe money is safe: PowerPyx, GTABoom, TechWiser. Family Savings can never be withdrawn: PowerPyx, GTABoom, 6estrellas.
+REELS.update({
+    "9B": dict(
+        slug="dont_die_with_cash", status="FOUND BY PLAYERS", bpm=104,
+        lines=[
+            dict(say="Don't make this mistake in GTA 6.", big="Don't die with\ncash on you", img="Boobie_Ike_01", fx=0.62),
+            dict(say="Wasted or busted, you lose every dollar you carry.", key="every", img="Lucia_Caminos_05", fx=0.25, tag="FOUND BY PLAYERS"),
+            dict(say="Bank it in BuckMe. That money stays.", key="BuckMe.", img="Vice_City_10", fx=0.4),
+            dict(say="But Family Savings never comes back out.", key="never", img="Jason_and_Lucia_03", fx=0.45),
+            dict(say="Send this to the friend who always dies rich.", big="Send this to the\nfriend who dies rich", img="Raul_Bautista_03", fx=0.45),
         ]),
 })
