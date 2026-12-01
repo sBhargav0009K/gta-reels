@@ -267,3 +267,38 @@ _warn("8C", "Don't pick a fight with a GTA 6 gator.", "Don't fight\nthis gator",
 _warn("2B", "Don't steal a car with a cat inside.", "Don't steal a car\nwith a cat in it")
 _warn("8D", "Don't take two shots when you hunt in GTA 6.", "Don't take\ntwo shots", drop=2)  # drops "One clean shot. Head or heart."
 REELS["2B"]["lines"][1]["say"] = "Players found cats hiding in parked cars."
+
+# ---- 10A-10C "Tommy's Vice City in GTA 6" series, fact-checked 1 Dec 2026 ----
+# Vercetti Estate on Starfish Island, white columns + fountain, doors locked but grounds walkable:
+#   GTABoom (22 Nov), gmtreks (26 Nov), MetaForge (25 Nov), Retrobroker (26 Nov), GTA6.house (23 Nov). Exact spot on the island disputed.
+# Ocean Beach returns with the Ocean View Hotel: GrandLeonida map guide (21 Nov), Retrobroker (26 Nov). Ocean View = Tommy's first safehouse (2002 game).
+# Vice Point / Little Haiti not found in GrandLeonida's map data (21 Nov); other wikis disagree -> UNTESTED, framed as a question.
+REELS.update({
+    "10A": dict(
+        slug="tommys_mansion_is_back", status="FOUND BY PLAYERS", bpm=104,
+        lines=[
+            dict(say="Tommy Vercetti's mansion is still in GTA 6.", big="Tommy's mansion\nis still here", img="Vice_City_26", fx=0.5),
+            dict(say="It's back on Starfish Island.", key="Starfish", img="Vice_City_15", fx=0.55, tag="FOUND BY PLAYERS"),
+            dict(say="White columns. The same fountain.", key="fountain.", img="Vice_City_17", fx=0.5),
+            dict(say="The doors are locked, but you can walk the grounds.", key="grounds.", img="Vice_City_11", fx=0.5),
+            dict(say="Send this to the friend who played in 2002.", big="Send this to your\n2002 Vice City friend", img="Vice_City_01", fx=0.5),
+        ]),
+    "10B": dict(
+        slug="tommys_first_hotel", status="FOUND BY PLAYERS", bpm=104,
+        lines=[
+            dict(say="Tommy's first hideout is back in GTA 6.", big="Tommy's first\nhideout is back", img="Vice_City_03", fx=0.5),
+            dict(say="The Ocean View Hotel, on Ocean Beach.", key="Ocean", img="Vice_City_05", fx=0.12, tag="FOUND BY PLAYERS"),
+            dict(say="In 2002, this is where Vice City started.", key="2002,", img="Vice_City_24", fx=0.5),
+            dict(say="Go stand where Tommy stood.", key="Tommy", img="Vice_City_27", fx=0.5),
+            dict(say="Which 2002 spot should I find next? Tell me.", big="Which 2002 spot\nshould I find next?", img="Vice_City_08", fx=0.5),
+        ]),
+    "10C": dict(
+        slug="where_did_vice_point_go", status="UNTESTED · TEST IT", bpm=104,
+        lines=[
+            dict(say="Where did Vice Point go?", big="Where did\nVice Point go?", img="Vice_City_09", fx=0.5),
+            dict(say="Ocean Beach and Starfish Island came back.", key="back.", img="Vice_City_10", fx=0.5),
+            dict(say="But one map guide still can't find Vice Point or Little Haiti.", key="can't", img="Vice_City_22", fx=0.5, tag="UNTESTED · TEST IT"),
+            dict(say="Renamed? Or gone?", key="gone?", img="Vice_City_02", fx=0.5),
+            dict(say="Found it? Tell me where.", big="Found it?\nTell me where", img="Vice_City_27", fx=0.5),
+        ]),
+})
