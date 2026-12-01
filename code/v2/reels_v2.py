@@ -253,3 +253,17 @@ REELS.update({
             dict(say="Send this to the friend who always dies rich.", big="Send this to the\nfriend who dies rich", img="Raul_Bautista_03", fx=0.45),
         ]),
 })
+
+# ---- Warning-hook test (user request 1 Dec 2026): "Don't ..." hooks on the next 5 queued reels ----
+# Facts unchanged from each reel's fact check; only the hook line changes, and one middle line is cut to stay <= 13 s.
+def _warn(rid, say, big, drop=None):
+    L = REELS[rid]["lines"]
+    L[0].update(say=say, big=big)
+    if drop is not None:
+        del L[drop]
+_warn("1C", "Don't pet every cat in GTA 6.", "Don't pet\nevery cat", drop=4)            # drops "Make it your mission to pet every cat"
+_warn("6C", "Don't try to walk into a GTA 6 casino.", "Don't try the\ncasino doors", drop=2)  # drops "Go see them at night"
+_warn("8C", "Don't pick a fight with a GTA 6 gator.", "Don't fight\nthis gator", drop=4)  # drops the guides' challenge line
+_warn("2B", "Don't steal a car with a cat inside.", "Don't steal a car\nwith a cat in it")
+_warn("8D", "Don't take two shots when you hunt in GTA 6.", "Don't take\ntwo shots", drop=2)  # drops "One clean shot. Head or heart."
+REELS["2B"]["lines"][1]["say"] = "Players found cats hiding in parked cars."
