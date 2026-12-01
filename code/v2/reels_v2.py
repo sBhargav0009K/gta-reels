@@ -302,3 +302,5 @@ REELS.update({
             dict(say="Found it? Tell me where.", big="Found it?\nTell me where", img="Vice_City_27", fx=0.5),
         ]),
 })
+# 8E cut to <= 13 s (1 Dec 2026): drop the single-source fisheye-filter line.
+del REELS["8E"]["lines"][4]
