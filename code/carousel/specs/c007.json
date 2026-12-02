@@ -1,0 +1,38 @@
+{
+ "case_no": "007",
+ "status": "Reported by press.",
+ "sources": "Sources: Digital Foundry via Kotaku, VGTimes; Rockstar Support, 23 Nov-2 Dec 2026",
+ "slides": [
+  {
+   "img": "Vice_City_10", "fx": 0.5, "fy": 0.5,
+   "label": "STATUS: ACCUSED",
+   "section": "THE CASE",
+   "title": "Did Rockstar\ndowngrade GTA\u00a06?",
+   "body": "After the first patch, players swore Vice City looked worse. We checked the evidence."
+  },
+  {
+   "img": "Vice_City_11", "fx": 0.5, "fy": 0.45,
+   "label": "EXHIBIT A: THE PATCH",
+   "section": "THE EVIDENCE",
+   "title": "The patch\nfixed the sky.",
+   "body": "Before Rockstar's 23 Nov update, weather could get stuck for long stretches. Now it changes again.",
+   "evidence": {"head": "ROCKSTAR'S FIX LIST", "text": "STUCK WEATHER NOW CHANGES"}
+  },
+  {
+   "img": "Grassrivers_04", "fx": 0.5, "fy": 0.35,
+   "label": "EXHIBIT B: THE TEST",
+   "section": "THE TURN",
+   "title": "Digital Foundry\nput it to the test.",
+   "body": "They compared GTA 6 before and after the patch. Their finding: no evidence of a downgrade.",
+   "highlight": "The 'worse' shots just had clouds."
+  },
+  {
+   "img": "Vice_City_15", "fx": 0.5, "fy": 0.5,
+   "label": "VERDICT: NOT GUILTY",
+   "section": "THE PAYOFF",
+   "title": "Not a downgrade.\nJust the weather.",
+   "body": "Wait for clear skies, then take the same screenshot again.",
+   "cta": "Send this to the friend who swears it got uglier."
+  }
+ ]
+}
