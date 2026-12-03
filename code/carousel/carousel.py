@@ -12,7 +12,7 @@ spec.json:
   "status": "Player-reported. Not confirmed by Rockstar."   (or "Confirmed by Rockstar." / "Reported in Rockstar previews.")
   "sources": "Sources: GameRant, Dexerto, 23 Nov 2026",
   "slides": [   exactly 4, story order: hook, clue/conflict, turn, payoff+CTA
-    {"img": "Vice_City_27", "fx": 0.5, "fy": 0.5,
+    {"img": "Vice_City_27", "fx": 0.5, "fy": 0.5,   optional "zoom": 1.0-3.0 (crop tighter)
      "label": "STATUS: UNCONFIRMED",          chip on the image (mono, caps)
      "section": "THE RUMOUR",                 numbered 00..03 automatically
      "title": "A door back\\nto 2002.",       \\n for line breaks; size auto-fits
@@ -54,10 +54,10 @@ def shot(name):
     return m[0]
 
 
-def photo(name, fx, fy):
+def photo(name, fx, fy, zoom=1.0):
     im = Image.open(shot(name)).convert("RGB")
     bw, bh = W - 2 * M, IMG_H
-    s = max(bw / im.width, bh / im.height)
+    s = max(bw / im.width, bh / im.height) * max(1.0, zoom)
     im = im.resize((int(im.width * s + 0.5), int(im.height * s + 0.5)), Image.LANCZOS)
     x = int((im.width - bw) * fx); y = int((im.height - bh) * fy)
     im = im.crop((x, y, x + bw, y + bh))
@@ -98,7 +98,7 @@ def render(spec, out):
         d.text((W - M, 64), f"{n:02d} / 04", font=inter(22, "Medium"), fill=GREY, anchor="ra")
         d.line([(M, 108), (W - M, 108)], fill=DIM, width=2)
         d.line([(M, 108), (M + (W - 2 * M) / 4 * n, 108)], fill=acc, width=4)
-        im.paste(photo(S["img"], S.get("fx", 0.5), S.get("fy", 0.5)), (M, IMG_TOP))
+        im.paste(photo(S["img"], S.get("fx", 0.5), S.get("fy", 0.5), S.get("zoom", 1.0)), (M, IMG_TOP))
         if S.get("label"):
             f = mono(20); lab = S["label"].upper(); tw = d.textlength(lab, font=f)
             d.rectangle([M, IMG_TOP + IMG_H - 44, M + tw + 32, IMG_TOP + IMG_H], fill=acc)

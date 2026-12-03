@@ -1,0 +1,51 @@
+{
+ "case_no": "008",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: VGTimes 29 Nov, 3DM 30 Nov, Sunday Guardian 3 Dec 2026",
+ "slides": [
+  {
+   "img": "Leonida_Keys_02",
+   "fx": 0.03,
+   "fy": 0.66,
+   "zoom": 2.6,
+   "label": "STATUS: PLAYER-REPORTED",
+   "section": "THE CASE",
+   "title": "The dog that\nwon't leave.",
+   "body": "Players say a GTA 6 dog doesn't run when its owner goes down. It stays."
+  },
+  {
+   "img": "Port_Gellhorn_06",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE CLIP",
+   "section": "THE EVIDENCE",
+   "title": "It lies down\nbeside him.",
+   "body": "In the viral clip, the dog walks up to its owner, sniffs him and lies down next to the body.",
+   "evidence": {
+    "head": "WHAT PLAYERS SAW",
+    "text": "SNIFFS · WHIMPERS · LIES DOWN"
+   }
+  },
+  {
+   "img": "Vice_City_19",
+   "fx": 0.0,
+   "fy": 0.4,
+   "zoom": 1.75,
+   "label": "EXHIBIT B: THE GUARD",
+   "section": "THE TURN",
+   "title": "Get too close\nand it turns.",
+   "body": "Reports say it keeps watch, ears down and tail tucked, and can attack if you step in.",
+   "highlight": "Rockstar hasn't commented."
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_05",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: TOO REAL",
+   "section": "THE PAYOFF",
+   "title": "Rockstar has\ndone this before.",
+   "body": "In GTA 5, a small dog visits a grave in Los Santos every day around 11 AM.",
+   "cta": "Send this to the friend who says GTA has no heart."
+  }
+ ]
+}
