@@ -1,0 +1,50 @@
+{
+ "case_no": "009",
+ "status": "Reported by press.",
+ "sources": "Sources: Game Informer 1 Dec, Critical Hits 1 Dec, Insider Gaming, 2026",
+ "slides": [
+  {
+   "img": "Vice_City_22",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: REPORTED BY PRESS",
+   "section": "THE CASE",
+   "title": "GTA 6 knows\nwhat day it is.",
+   "body": "A holiday ad hit Leonida's radio around Thanksgiving. Nobody reported hearing it before."
+  },
+  {
+   "img": "Ambrosia_05",
+   "fx": 1.0,
+   "fy": 0.85,
+   "label": "EXHIBIT A: THE AD",
+   "section": "THE EVIDENCE",
+   "title": "Uncle Jack's\ngives thanks.",
+   "body": "In the new radio ad, a family thanks Uncle Jack's Liquor for their holiday shopping. It wasn't there at launch on 19 Nov.",
+   "evidence": {
+    "head": "FIRST HEARD",
+    "text": "AROUND THANKSGIVING · 26 NOV"
+   },
+   "zoom": 1.7
+  },
+  {
+   "img": "Vice_City_08",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: TWO THEORIES",
+   "section": "THE TURN",
+   "title": "A patch, or the\nreal calendar?",
+   "body": "Press can't tell if it came in an update or if the game reads the real date.",
+   "highlight": "Rockstar hasn't commented."
+  },
+  {
+   "img": "Vice_City_17",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "NEXT DATE: 25 DEC",
+   "section": "THE PAYOFF",
+   "title": "So what plays\nat Christmas?",
+   "body": "No Christmas content is confirmed. Keep the radio on this December and tell us what you hear.",
+   "cta": "Send this to the friend who plays every night in December."
+  }
+ ]
+}
