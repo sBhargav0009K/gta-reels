@@ -1,0 +1,49 @@
+{
+ "case_no": "010",
+ "status": "Reported by press.",
+ "sources": "Sources: KultureGeek 3 Dec 2026, CE-Sphere via Yahoo News 4 Dec 2026",
+ "slides": [
+  {
+   "img": "Vice_City_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: REPORTED BY PRESS",
+   "section": "THE CASE",
+   "title": "Rockstar locked\nGTA 6 in a library.",
+   "body": "France's national library now holds a hard drive of GTA 6's secrets."
+  },
+  {
+   "img": "Vice_City_27",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE HARD DRIVE",
+   "section": "THE EVIDENCE",
+   "title": "Never shown.\nNever made public.",
+   "body": "Rockstar gave the BnF the game plus internal documents, sketches and working versions from its creation.",
+   "evidence": {
+    "head": "ROCKSTAR VP ALEX HADJADJ",
+    "text": "\"INTERNAL DOCUMENTS NEVER SHOWN\""
+   }
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_02",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE LOCK",
+   "section": "THE TURN",
+   "title": "Locked until\nearly 2027.",
+   "body": "Researchers can study it from early 2027. It won't be open to everyone.",
+   "highlight": "It sits beside Victor Hugo and Proust manuscripts."
+  },
+  {
+   "img": "Leonida_Keys_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "OPENS: EARLY 2027",
+   "section": "THE PAYOFF",
+   "title": "What's in the\nworking builds?",
+   "body": "The contents haven't been made public. What do you hope they kept? Tell us below.",
+   "cta": "Send this to the friend who'd fly to Paris to see it."
+  }
+ ]
+}
