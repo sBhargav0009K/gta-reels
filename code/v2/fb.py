@@ -53,6 +53,31 @@ def prep_image(name, fx, fy):
     return np.clip(a, 0, 255).astype(np.uint8)
 
 
+class VidReader:
+    """Streams W x H frames from our own gameplay capture. v = dict(src, t, cx, mode: 'crop' 9:16 or 'lb' letterbox)."""
+    def __init__(self, v):
+        src, t0 = v["src"], v["t"]
+        ty0, th = v.get("ty", 450), v.get("th", 1340)
+        cw = int(th * 9 / 16); x = int(v.get("cx", 1950) - cw / 2)
+        crop = f"crop={cw}:{th}:{x}:{ty0},scale={W}:{H}"
+        if v.get("mode") == "lb":
+            tx, tw = v.get("tx", 700), v.get("tw", 2340); fh = int(tw * 9 / 16)
+            fy = v.get("fy_px", 330)
+            vf = (f"[0:v]split[a][b];[a]{crop},boxblur=24:2,eq=brightness=-0.18[bg];"
+                  f"[b]crop={tw}:{fh}:{tx}:{v.get('ty_fg', ty0+10)},scale={W}:-2[fg];[bg][fg]overlay=0:{fy},fps={FPS},format=rgb24")
+            args = ["-filter_complex", vf]
+        else:
+            args = ["-vf", f"{crop},eq=contrast=1.06:saturation=1.1,fps={FPS},format=rgb24"]
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-i", src, *args, "-f", "rawvideo", "-"],
+                                  stdout=subprocess.PIPE)
+        self.last = None
+    def next(self):
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) == W * H * 3:
+            self.last = Image.frombytes("RGB", (W, H), b)
+        return self.last
+
+
 def frame_bg(arr, p, mode, punch):
     """p: 0..1 progress through the scene. mode: 'in' push-in, 'out' pull-out, 'l'/'r' pan."""
     BH, BW = arr.shape[:2]
@@ -105,7 +130,7 @@ def draw_header(img, R, t, total):
     col = TEAL if st.startswith("CONFIRMED") else YEL
     d.rounded_rectangle([x, 118, x + sw + 36, 170], 26, outline=col, width=3)
     d.text((x + 18, 144), st, font=f2, fill=col, anchor="lm")
-    d.text((66, 198), "Gameplay screenshots: Rockstar Games", font=inter(21, "SemiBold"), fill=(235, 230, 240))
+    d.text((66, 198), R.get("credit", "Gameplay screenshots: Rockstar Games"), font=inter(21, "SemiBold"), fill=(235, 230, 240))
 
 
 def wrap_lines(d, text, f, maxw, sw):
@@ -258,7 +283,8 @@ def build(rid, preview=False):
         w.writeframes((np.stack([mix, mix], 1) * 32767).astype(np.int16).tobytes())
     # 3) frames
     SHADE = SHADE or make_shade()
-    imgs = [prep_image(s["img"], s.get("fx", 0.5), s.get("fy", 0.5)) for s in timeline]
+    imgs = [None if s.get("vid") else prep_image(s["img"], s.get("fx", 0.5), s.get("fy", 0.5)) for s in timeline]
+    readers = {}
     modes = ["in", "r", "out", "l", "in", "r", "out"]
     nf = int(total * FPS)
     frames_to = sorted(set([int(0.03 * FPS)] + [int(((s["s0"] + s["s1"]) / 2) * FPS) for s in timeline])) if preview else None
@@ -274,7 +300,15 @@ def build(rid, preview=False):
         sc = timeline[si]
         p = (tt - sc["s0"]) / max(0.1, sc["s1"] - sc["s0"])
         punch = 0.0 if si == 0 else max(0, 1 - (tt - sc["s0"]) / 0.18)
-        img = frame_bg(imgs[si], p, sc.get("move", modes[si % len(modes)]), punch).convert("RGBA")
+        if sc.get("vid"):
+            if preview:   # seek straight to this moment
+                v = dict(sc["vid"]); v["t"] = v["t"] + (tt - sc["s0"]); img = VidReader(v).next().convert("RGBA")
+            else:
+                if si not in readers:
+                    readers[si] = VidReader(sc["vid"])
+                img = readers[si].next().convert("RGBA")
+        else:
+            img = frame_bg(imgs[si], p, sc.get("move", modes[si % len(modes)]), punch).convert("RGBA")
         img.alpha_composite(SHADE)
         draw_header(img, R, tt, total)
         if sc.get("big"):   # hook / CTA as big text (shown from the very first frame of the scene)

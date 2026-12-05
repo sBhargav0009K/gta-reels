@@ -319,4 +319,14 @@ REELS.update({
             dict(say="Same base. Nobody saw you.", big="Same base.\nNobody saw you.", img="Jason_Duval_10", fx=0.62),
             dict(say="Send this to your guns-blazing friend.", key="guns-blazing", img="Leonida_Keys_01", fx=0.6),
         ]),
+    "12A": dict(
+        slug="dont_skip_the_gym", status="FOUND BY PLAYERS", bpm=108, credit="Gameplay: our own capture",
+        lines=[
+            dict(say="Don't skip the gym in GTA 6.", big="Don't skip\nthe gym\nin GTA 6", vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=0.4, cx=1900)),
+            dict(say="Repeat a lift, and Jason needs time to recover.", key="recover.", vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=8.0, mode="lb", tx=1150, tw=1880, ty_fg=740)),
+            dict(say="Switch it up. Three lifts finish the workout.", key="Three", vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=14.5, cx=1960), tag="FOUND BY PLAYERS"),
+            dict(say="Strength builds muscle, and permanently extends your health.", key="health.", vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=24.0, cx=1960)),
+            dict(say="Send this to your gym bro.", big="Send this to\nyour gym bro", gap=0.05, vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=30.0, cx=1880)),
+            dict(say="Even Jason trains more than him.", big="Even Jason\ntrains more\nthan him", big_cols=[(255,255,255),(255,214,0)], vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=32.4, cx=1880)),
+        ]),
 })
