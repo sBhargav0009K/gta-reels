@@ -1,0 +1,50 @@
+{
+ "case_no": "011",
+ "status": "Player-made mod. Reported by press.",
+ "sources": "Sources: TheGamer, VGTimes, Pro-Gamer 5 Dec 2026; Dexerto 25 Nov 2026",
+ "slides": [
+  {
+   "img": "Mount_Kalaga_National_Park_03",
+   "fx": 0.85,
+   "fy": 0.75,
+   "zoom": 1.6,
+   "label": "STATUS: PLAYER-MADE MOD",
+   "section": "THE CASE",
+   "title": "Rockstar cut\ncrawling.",
+   "body": "A modder just brought it back. It works, with one big catch."
+  },
+  {
+   "img": "Grassrivers_03",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE MOD",
+   "section": "THE EVIDENCE",
+   "title": "Jason drops flat\nand crawls.",
+   "body": "Modder Speclizer_ restored the cut prone crawl. One report says it came from leftover game files.",
+   "evidence": {
+    "head": "SPECLIZER_ ON X",
+    "text": "\"SURPRISINGLY, IT WORKS REALLY WELL\""
+   }
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE CATCH",
+   "section": "THE TURN",
+   "title": "It crawls.\nIt can't shoot.",
+   "body": "The restored moves have no aiming or shooting animations, so no weapons while lying flat.",
+   "highlight": "In the released game you can't go prone on command. A car or debris can knock you flat."
+  },
+  {
+   "img": "Leonida_Keys_06",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "MOTIVE: UNKNOWN",
+   "section": "THE PAYOFF",
+   "title": "Why did\nRockstar cut it?",
+   "body": "Rob Nelson and Scott Mitchell told PC Games crawling was planned. No reason given. Crawl or no crawl?",
+   "cta": "Send this to the friend who plays every shooter lying down."
+  }
+ ]
+}
