@@ -1,0 +1,51 @@
+{
+ "case_no": "012",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: NoobFeed 1 Dec 2026; Gfinity Esports 1 Dec 2026",
+ "slides": [
+  {
+   "img": "Mount_Kalaga_National_Park_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: UNSOLVED",
+   "section": "THE CASE",
+   "title": "Who is the\nGliding Man?",
+   "body": "Four fire towers in Mount Kalaga. Their logbooks describe something nobody can explain."
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_05",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE LOGBOOKS",
+   "section": "THE EVIDENCE",
+   "title": "The ranger's\nlast entries.",
+   "body": "In June, a ranger notes garbled radio calls from Moreau tower. Then one line repeats.",
+   "evidence": {
+    "head": "SWITCHBACK TOWER LOGBOOK",
+    "text": "\"I SEE THE GLIDING MAN\""
+   }
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_02",
+   "fx": 1.0,
+   "fy": 0.6,
+   "zoom": 3.0,
+   "label": "EXHIBIT B: JUNE 16",
+   "section": "THE TURN",
+   "title": "Smoke. Lights.\nEvacuate.",
+   "body": "The logs end with smoke, lights in the sky and an evacuation order. Moreau tower is burned to its frame.",
+   "highlight": "One guide says its radio crackles at night from about 10 PM."
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_06",
+   "fx": 0.95,
+   "fy": 0.3,
+   "zoom": 1.8,
+   "label": "REWARD: NONE FOUND",
+   "section": "THE PAYOFF",
+   "title": "Still\nunsolved.",
+   "body": "No one has found a reward or an answer yet. Ghost, alien or something else?",
+   "cta": "Send this to the friend who solves every mystery."
+  }
+ ]
+}
