@@ -1,0 +1,50 @@
+{
+ "case_no": "013",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: Dexerto 6 Dec 2026; Critical Hits 6 Dec 2026",
+ "slides": [
+  {
+   "img": "Port_Gellhorn_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: UNCONFIRMED",
+   "section": "THE CASE",
+   "title": "A postcard from\nLiberty City.",
+   "body": "It sits in a motel reception in GTA 6's second chapter. Fans think it's a message."
+  },
+  {
+   "img": "Port_Gellhorn_01",
+   "fx": 0.85,
+   "fy": 0.7,
+   "zoom": 2.2,
+   "label": "EXHIBIT A: THE RACK",
+   "section": "THE EVIDENCE",
+   "title": "Slot seven.\nRoom 107.",
+   "body": "A postcard rack at the front desk. The Liberty City card sits in the 7th slot, labelled 107.",
+   "evidence": {
+    "head": "SHARED BY @GTAVI_COUNTDOWN, 5 DEC",
+    "text": "\"FIRST POTENTIAL GTA 7 HINT\""
+   }
+  },
+  {
+   "img": "Vice_City_27",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE 7",
+   "section": "THE TURN",
+   "title": "A GTA 7\nteaser?",
+   "body": "Fans read the 7 as a nod to the next game in Liberty City. Rockstar hasn't said a word.",
+   "highlight": "It may just be a tribute to a classic city."
+  },
+  {
+   "img": "Vice_City_01",
+   "fx": 0.5,
+   "fy": 0.6,
+   "label": "VERDICT: OPEN",
+   "section": "THE PAYOFF",
+   "title": "Check the rack\nyourself.",
+   "body": "At a motel desk in Chapter 2, look for slot 107. Liberty City next, or somewhere new?",
+   "cta": "Send this to the friend who still plays GTA IV."
+  }
+ ]
+}
