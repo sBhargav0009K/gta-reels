@@ -330,3 +330,86 @@ REELS.update({
             dict(say="Even Jason trains more than him.", big="Even Jason\ntrains more\nthan him", big_cols=[(255,255,255),(255,214,0)], vid=dict(src="/mnt/user-data/uploads/IMG_6079.mov", t=32.4, cx=1880)),
         ]),
 })
+
+# ---- 13A-13K (9 Dec 2026): "FREE IN GTA 6" series + cars, watches, hunting. 3 hooks per reel:
+# H1 stake (frame 0) · H2 twist (~4 s) · H3 save reason (~8 s) · send line. Facts: REEL_LOG.md "Batch 13 fact check".
+FP = "FOUND BY PLAYERS"
+REELS.update({
+    "13A": dict(slug="free_fast_furious_car", status="FREE IN GTA 6 #1", bpm=104, lines=[
+        dict(say="The Fast and Furious car is in GTA 6.", big="The Fast & Furious\ncar is in GTA 6", img="Vice_City_24", fx=0.45),
+        dict(say="Vespucci Island. A mansion garage.", key="garage.", img="Vice_City_17", fx=0.5, tag=FP),
+        dict(say="Steal it? Still not yours.", key="not", img="Jason_Duval_02", fx=0.5),
+        dict(say="Moses, Chapter 2: your first car registers free.", key="free.", img="Port_Gellhorn_06", fx=0.5),
+        dict(say="Send this to your car guy.", big="Save this.\nSend it to your car guy", img="Vice_City_24", fx=0.6),
+    ]),
+    "13B": dict(slug="free_supercar_five_photos", status="FREE IN GTA 6 #2", bpm=104, lines=[
+        dict(say="Five photos. One free supercar.", big="5 photos =\n1 free supercar", img="Vice_City_09", fx=0.4),
+        dict(say="Find the five ten-ten murals in Vice City.", key="murals", img="Vice_City_03", fx=0.5, tag=FP),
+        dict(say="Photo all five: a ninety-five Cheetah is yours.", key="Cheetah", img="Vice_City_24", fx=0.4),
+        dict(say="Garage code? One zero one zero.", key="code?", img="Vice_City_22", fx=0.5),
+        dict(say="Next: the mural everyone gets wrong.", big="Next: the mural\neveryone gets wrong", img="Vice_City_27", fx=0.5),
+    ]),
+    "13C": dict(slug="the_mural_everyone_gets_wrong", status="FREE IN GTA 6 #3", bpm=104, lines=[
+        dict(say="This photo won't count.", big="This photo\nwon't count", img="Vice_City_11", fx=0.4),
+        dict(say="The fifth mural is on the Crosstown rail bridge.", key="bridge.", img="Vice_City_27", fx=0.6, tag=FP),
+        dict(say="Shoot the plain bridge, and the game says something's missing.", key="missing.", img="Vice_City_03", fx=0.4),
+        dict(say="Stand on the colourful side. Wait for the colourful train.", key="train.", img="Vice_City_09", fx=0.5),
+        dict(say="Send this to whoever's stuck on four of five.", big="Stuck on\n4 of 5?", img="Vice_City_15", fx=0.5),
+    ]),
+    "13D": dict(slug="keep_the_car_you_stole", status="FREE IN GTA 6 #4", bpm=104, lines=[
+        dict(say="Your stolen car vanishes when you reload.", big="Your stolen car\nvanishes on reload", img="Vice_City_09", fx=0.6),
+        dict(say="Unless you register it. Moses, or a Pay 'n' Spray.", key="register", img="Port_Gellhorn_03", fx=0.5, tag=FP),
+        dict(say="Scan it first. The app shows the fee.", key="fee.", img="Jason_Duval_02", fx=0.5),
+        dict(say="Then Scooter Bros brings it to you, anywhere.", key="anywhere.", img="Vice_City_15", fx=0.5),
+        dict(say="Save this. Send it to your getaway driver.", big="Save this.\nSend it to your driver", img="Vice_City_24", fx=0.45),
+    ]),
+    "13E": dict(slug="five_grand_in_jasons_old_house", status="FREE IN GTA 6 #5", bpm=104, lines=[
+        dict(say="Five thousand dollars survived the fire.", big="$5,000 survived\nthe fire", img="Jason_and_Lucia_03", fx=0.5),
+        dict(say="Jason's rainy day fund. Under the bedroom floor, in Key Lento.", key="floor,", img="Leonida_Keys_03", fx=0.5, tag=FP),
+        dict(say="But cops watch the front door and the dock.", key="cops", img="Vice_City_17", fx=0.5),
+        dict(say="Sneak in from the side. Grab it. Get out.", key="Grab", img="Lucia_Caminos_10", fx=0.5),
+        dict(say="Save this for your first broke day.", big="Save this for\nyour broke day", img="Boobie_Ike_01", fx=0.6),
+    ]),
+    "13F": dict(slug="fastest_car_is_free", status=FP, bpm=108, lines=[
+        dict(say="The fastest car in GTA 6 is free.", big="The fastest car\nin GTA 6 is free", img="Vice_City_26", fx=0.5),
+        dict(say="It's not on the map. Scan ten No Flusher tags.", key="tags.", img="Vice_City_05", fx=0.6, tag=FP),
+        dict(say="They lead to Andrew Node's Thrax. No tracker.", key="tracker.", img="Vice_City_17", fx=0.5),
+        dict(say="Register it. But don't mod it.", key="mod", img="Port_Gellhorn_03", fx=0.5),
+        dict(say="Send this to your fastest friend.", big="Send this to your\nfastest friend", img="Vice_City_24", fx=0.6),
+    ]),
+    "13G": dict(slug="supercar_keys_inside", status=FP, bpm=108, lines=[
+        dict(say="This supercar has the keys inside.", big="This supercar has\nthe keys inside", img="Vice_City_10", fx=0.5),
+        dict(say="The Royal Ruby Emerus. Vespucci Island, mansion garage.", key="Emerus.", img="Vice_City_17", fx=0.5, tag=FP),
+        dict(say="But guards watch the front gate.", key="gate.", img="Vice_City_21", fx=0.5),
+        dict(say="Go over the hedge. No alarm, no tracker.", key="hedge.", img="Vice_City_26", fx=0.5),
+        dict(say="Save this. Send it to your car thief friend.", big="Save this for\nyour next heist", img="Vice_City_15", fx=0.5),
+    ]),
+    "13H": dict(slug="cant_buy_these_watches", status=FP, bpm=104, lines=[
+        dict(say="You can't buy GTA 6's best watches.", big="You can't buy\nthese watches", img="Jason_Duval_06", fx=0.55),
+        dict(say="Thirty-four of them. No shop sells them.", key="sells", img="Vice_City_21", fx=0.5, tag=FP),
+        dict(say="Find ten, and you can move time forward.", key="time", img="Vice_City_27", fx=0.5),
+        dict(say="First one: Kingpin Bowling, Port Gellhorn.", key="Gellhorn.", img="Port_Gellhorn_06", fx=0.5),
+        dict(say="Save this. How many have you found?", big="How many\nhave you found?", img="Brian_Heder_03", fx=0.5),
+    ]),
+    "13I": dict(slug="crocodile_worth_28k", status=FP, bpm=104, lines=[
+        dict(say="This crocodile is worth twenty-eight thousand dollars.", big="This croc is\nworth $28,250", img="Grassrivers_08", fx=0.5),
+        dict(say="But it isn't there until Bret texts you the clue.", key="clue.", img="Grassrivers_04", fx=0.5, tag=FP),
+        dict(say="Island between Wetman Bay and Cottonmouth Lake.", key="Cottonmouth", img="Grassrivers_05", fx=0.5),
+        dict(say="One clean shot. Damage it, and the price drops.", key="drops.", img="Grassrivers_07", fx=0.6),
+        dict(say="Save this for your next hunt.", big="Save this for\nyour next hunt", img="Mount_Kalaga_National_Park_05", fx=0.5),
+    ]),
+    "13J": dict(slug="bret_wont_buy_bad_kills", status=FP, bpm=104, lines=[
+        dict(say="Bret won't pay for a bad kill.", big="Bret won't pay\nfor a bad kill", img="Mount_Kalaga_National_Park_05", fx=0.4),
+        dict(say="Only Pristine or Good. Use the right rifle.", key="Pristine", img="Mount_Kalaga_National_Park_04", fx=0.5, tag=FP),
+        dict(say="And a normal deer tops out at five hundred and five dollars.", key="deer", img="Mount_Kalaga_National_Park_03", fx=0.5),
+        dict(say="Big animals? Send Bret a photo. He collects them.", key="photo.", img="Grassrivers_07", fx=0.5),
+        dict(say="Save this before your next hunt.", big="Save this before\nyour next hunt", img="Grassrivers_04", fx=0.5),
+    ]),
+    "13K": dict(slug="hunting_is_jason_only", status=FP, bpm=104, lines=[
+        dict(say="Lucia can't do this job.", big="Lucia can't\ndo this job", img="Lucia_Caminos_10", fx=0.5),
+        dict(say="Hunting for money is Jason only.", key="Jason", img="Mount_Kalaga_National_Park_03", fx=0.5, tag=FP),
+        dict(say="Chapter 2, after Coffee Break: the mission Veteran Hunted.", key="Hunted.", img="Mount_Kalaga_National_Park_02", fx=0.5),
+        dict(say="Then Bret buys what you hunt, at his cabin on Mount Kalaga.", key="cabin", img="Mount_Kalaga_National_Park_04", fx=0.5),
+        dict(say="Save this. Team Jason or team Lucia?", big="Team Jason or\nteam Lucia?", img="Jason_and_Lucia_13", fx=0.5),
+    ]),
+})
