@@ -1,0 +1,50 @@
+{
+ "case_no": "014",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: ScreenRant 9 Dec 2026; Dexerto 8 Dec 2026; NME",
+ "slides": [
+  {
+   "img": "Grassrivers_05",
+   "fx": 0.5,
+   "fy": 0.55,
+   "label": "STATUS: UNSOLVED",
+   "section": "THE CASE",
+   "title": "A town you\nshould not see.",
+   "body": "A voice is hidden inside a GTA 6 radio song. It describes a place nobody has found."
+  },
+  {
+   "img": "Grassrivers_04",
+   "fx": 0.25,
+   "fy": 0.7,
+   "zoom": 1.5,
+   "label": "EXHIBIT A: THE SONG",
+   "section": "THE CLUE",
+   "title": "Tune in.\nWait for 1:48.",
+   "body": "\"Rhythm of the Night\" by Michael Bibi, on CircoLoco Records Radio. About 1:48 in, a voice starts talking under the beat.",
+   "evidence": {
+    "head": "PLAYERS' TRANSCRIPT",
+    "text": "\"A TOWN YOU SHOULD NOT SEE\""
+   }
+  },
+  {
+   "img": "Leonida_Keys_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE DIRECTIONS",
+   "section": "THE TURN",
+   "title": "Past the marshes.\nUnder the grass.",
+   "body": "It talks of a road beyond the marshes, broken signs where the radio fades, a lighthouse burning miles from shore and a \"city under grass\".",
+   "highlight": "No one has found it. Rockstar hasn't said a word."
+  },
+  {
+   "img": "Grassrivers_03",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: OPEN CASE",
+   "section": "THE HUNT",
+   "title": "Help us\nfind it.",
+   "body": "Headphones on, tune in, then go looking. Grassrivers or the lighthouse? Tell us below.",
+   "cta": "Send this to the friend who always has headphones on."
+  }
+ ]
+}
