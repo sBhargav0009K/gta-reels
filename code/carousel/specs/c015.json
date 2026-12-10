@@ -1,0 +1,47 @@
+{
+ "case_no": "015",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: VGTimes 10 Dec 2026; Android Headlines, RockstarINTEL 9 Dec 2026",
+ "slides": [
+  {
+   "img": "Vice_City_11",
+   "fx": 0.6,
+   "fy": 0.5,
+   "label": "STATUS: PLAYER-REPORTED",
+   "section": "THE CASE",
+   "title": "A ship from\nLiberty City.",
+   "body": "Players found GTA IV's most famous ship docked in GTA 6. It carries a six-digit number."
+  },
+  {
+   "img": "Ambrosia_02",
+   "fx": 0.5,
+   "fy": 0.6,
+   "zoom": 1.3,
+   "label": "EXHIBIT A: THE SHIP",
+   "section": "THE CLUE",
+   "title": "Platypus IV.\nDocked in Millport.",
+   "body": "In GTA IV, the Platypus brought Niko Bellic to Liberty City. Now a Platypus IV sits in Millport.",
+   "evidence": {"head": "PAINTED ON THE SHIP", "text": "LIBERTY CITY  290428"}
+  },
+  {
+   "img": "Vice_City_15",
+   "fx": 0.5,
+   "fy": 0.6,
+   "label": "EXHIBIT B: THE NUMBER",
+   "section": "THE TURN",
+   "title": "Read it\nas a date.",
+   "body": "Fans read 290428 as 29.04.28. GTA IV came out on 29 April 2008, so that's its 20th birthday.",
+   "highlight": "Rockstar hasn't said a word."
+  },
+  {
+   "img": "Ambrosia_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: OPEN CASE",
+   "section": "THE VERDICT",
+   "title": "Remake, DLC\nor just a tribute?",
+   "body": "GTA IV remake or Liberty City DLC? Pick one below.",
+   "cta": "Send this to the friend who played GTA IV."
+  }
+ ]
+}
