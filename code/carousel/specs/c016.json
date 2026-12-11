@@ -1,0 +1,49 @@
+{
+ "case_no": "016",
+ "status": "Reported by press.",
+ "sources": "Sources: VICE, KeenGamer, Beebom, GamingBible, 11 Dec 2026",
+ "slides": [
+  {
+   "img": "Vice_City_13",
+   "fx": 0.5,
+   "fy": 0.45,
+   "label": "STATUS: REPORTED BY PRESS",
+   "section": "THE CASE",
+   "title": "Game of the Year.\nBut it lost one.",
+   "body": "GTA 6 won Game of the Year at The Game Awards on 10 Dec. One award got away."
+  },
+  {
+   "img": "Vice_City_27",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE HAUL",
+   "section": "THE EVIDENCE",
+   "title": "Eight awards\nin one night.",
+   "body": "GOTY, Direction, Narrative, Score & Music, Audio, Action/Adventure, Players' Voice. Lucia's actor Manni L. Perez won Best Performance.",
+   "evidence": {
+    "head": "TOTAL",
+    "text": "8 WINS (MOST REPORTS)"
+   }
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE ONE IT LOST",
+   "section": "THE TURN",
+   "title": "It lost on\nhow it looks.",
+   "body": "Best Art Direction went to the Zelda: Ocarina of Time remake.",
+   "highlight": "One win short of Clair Obscur's record of nine."
+  },
+  {
+   "img": "Vice_City_24",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: YOUR CALL",
+   "section": "THE VERDICT",
+   "title": "Deserved or\noverhyped?",
+   "body": "Red Dead 2 lost GOTY in 2018. This time Rockstar won. Did the jury get Art Direction wrong?",
+   "cta": "Send this to the friend who called it overhyped."
+  }
+ ]
+}
