@@ -1,0 +1,49 @@
+{
+ "case_no": "017",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: Dexerto 7 Dec, Gfinity 9 Dec 2026",
+ "slides": [
+  {
+   "img": "Mount_Kalaga_National_Park_05",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: UNSOLVED",
+   "section": "THE CASE",
+   "title": "Red Dead's\nspider mystery\nis in GTA 6.",
+   "body": "Red Dead 2's biggest unsolved puzzle may have followed Rockstar to Leonida."
+  },
+  {
+   "img": "Vice_City_26",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT A: THE GARDEN",
+   "section": "THE CLUE",
+   "title": "A question mark\nmade of hedges.",
+   "body": "A house in Capri has a giant question mark grown into its garden. Nearby, a guitar points at a pole.",
+   "evidence": {
+    "head": "FOUND BY",
+    "text": "XGARBETT, 6 DEC"
+   }
+  },
+  {
+   "img": "Brian_Heder_02",
+   "fx": 0.6,
+   "fy": 0.4,
+   "label": "EXHIBIT B: BRIAN'S BACK ROOM",
+   "section": "THE TURN",
+   "title": "Then someone\nwrote on the sign.",
+   "body": "In Brian's lockup, a sign about a spider infestation hangs by a dreamcatcher. Under it, a scrawled \"Bulls**t!\"",
+   "highlight": "And a guitar points straight at it."
+  },
+  {
+   "img": "Mount_Kalaga_National_Park_04",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: OPEN",
+   "section": "THE VERDICT",
+   "title": "Clue or just\na dev joke?",
+   "body": "In Red Dead 2, the webs only show up at night and nobody has solved it. Rockstar hasn't commented.",
+   "cta": "Send this to the friend still hunting webs in Red Dead 2."
+  }
+ ]
+}
