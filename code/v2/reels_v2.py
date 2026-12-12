@@ -413,3 +413,37 @@ REELS.update({
         dict(say="Save this. Team Jason or team Lucia?", big="Team Jason or\nteam Lucia?", img="Jason_and_Lucia_13", fx=0.5),
     ]),
 })
+
+# ---- 14A/14B (13 Dec 2026): first OPEN-LOOP reels (reel-code/OPEN_LOOP_RULE.md, experiment 40).
+# Only line 1 is a hook; every later line answers the last question and opens the next. Badge = the visible question.
+RED = (255, 80, 80); GRN = (90, 230, 140); GRY = (170, 165, 185); YEL = (255, 214, 60)
+REELS.update({
+    "14A": dict(slug="can_you_clear_3_gators", status=FP, bpm=108, lines=[
+        dict(say="Can you clear three gators?", big="Can you clear\n3 gators?", img="Grassrivers_04", fx=0.82,
+             cnt=[(0.5, "0 / 3", YEL)]),
+        dict(say="One reviewer tried. He got eaten.", key="eaten.", img="Grassrivers_07", fx=0.55, tag=FP,
+             cnt=[(1.6, "0 / 3", RED)]),
+        dict(say="He emptied his gun into gator one,", key="one,", img="Grassrivers_01", fx=0.22,
+             cnt=[(1.2, "1 / 3", YEL)]),
+        dict(say="and had nothing left for gator two.", key="two.", img="Grassrivers_03", fx=0.5,
+             cnt=[(1.2, "1 / 3  FAIL", RED)]),
+        dict(say="Guides list it as a real challenge. Three wild gators.", key="challenge.", img="Grassrivers_02", fx=0.5,
+             cnt=[(0.98, "3 GATORS = CHALLENGE", GRN)]),
+        dict(say="Send this to the friend who'd try anyway.", big="Send this to the\nfriend who'd try", img="Grassrivers_06", fx=0.12,
+             cnt=[(0.3, "0 / 3", YEL)]),
+    ]),
+    "14B": dict(slug="25k_gator_on_a_golf_course", status=FP, bpm=108, rate="+12%", lines=[
+        dict(say="Your next twenty-five grand is on a golf course.", big="Your next $25,000 is\non a golf course", img="Vice_City_10", fx=0.4,
+             cnt=[(0.6, "$25,000 ?", YEL)]),
+        dict(say="A gator. Fourth hole, Leaf Links.", key="Leaf", img="Grassrivers_08", fx=0.55, tag=FP,
+             cnt=[(0.4, "HOLE 4", YEL)]),
+        dict(say="It's not there till Bret texts you.", key="Bret", img="Mount_Kalaga_National_Park_01", fx=0.5,
+             cnt=[(1.0, "LOCKED", GRY)]),
+        dict(say="Shoot it: security comes. Then cops.", key="cops.", img="Vice_City_17", fx=0.3,
+             cnt=[(1.4, "COPS", RED)]),
+        dict(say="Clean shot: twenty-five. Messy: fourteen.", key="Clean", img="Vice_City_15", fx=0.5,
+             cnt=[(0.62, "$25,000", GRN), (2.14, "$14,250", RED)]),
+        dict(say="Would you risk it?", big="Would you\nrisk it?", img="Vice_City_11", fx=0.4,
+             cnt=[(0.2, "$25,000 ?", YEL)]),
+    ]),
+})

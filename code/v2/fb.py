@@ -324,6 +324,20 @@ def build(rid, preview=False):
             if cur:
                 k = ease((tt - (cur[0][1] - 0.05)) / 0.12)
                 caption(img, cur, sc.get("key"), k)
+        # open-loop badge: counter / price tag. Each scene may give cnt=[(sec_into_scene, text, colour), ...];
+        # the badge keeps its last state across cuts and pops when it changes.
+        st = None; st_t = 0
+        for j in range(si + 1):
+            for (off, txt, col) in timeline[j].get("cnt", []):
+                at = timeline[j]["s0"] + off
+                if at <= tt + 1e-6: st, st_t = (txt, col), at
+        if st:
+            d = ImageDraw.Draw(img, "RGBA"); txt, col = st
+            kp = min(1, (tt - st_t) / 0.22); sc_k = 1 + 0.35 * max(0, 1 - kp) * (1 if kp < 1 else 0)
+            f = anton(int(96 * sc_k)); tw = text_w(d, txt, f)
+            bx0, by0 = W / 2 - tw / 2 - 40, 430 - 8 * (sc_k - 1) * 10
+            d.rounded_rectangle([bx0, by0, bx0 + tw + 80, by0 + 150 * sc_k], 34, fill=(8, 6, 12, 215), outline=col, width=6)
+            d.text((W / 2, by0 + 75 * sc_k), txt, font=f, fill=col, anchor="mm")
         if sc.get("tag"):   # small fact tag on a scene (e.g. "CONFIRMED BY ROCKSTAR")
             d = ImageDraw.Draw(img); f = inter(30, "ExtraBold"); tw = text_w(d, sc["tag"], f)
             kk = ease((tt - sc["s0"] - 0.25) / 0.2)
