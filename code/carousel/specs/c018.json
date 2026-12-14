@@ -1,0 +1,49 @@
+{
+ "case_no": "018",
+ "status": "Reported by press.",
+ "sources": "Sources: Dexerto 10 Dec, Notebookcheck 12 Dec 2026",
+ "slides": [
+  {
+   "img": "Ambrosia_01",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "STATUS: REPORTED BY PRESS",
+   "section": "THE CASE",
+   "title": "Slayer fought\nRockstar over\nGTA 6's metal.",
+   "body": "Kerry King co-hosts The Chamber 106.6. He didn't just read the intros."
+  },
+  {
+   "img": "Vice_City_13",
+   "fx": 0.5,
+   "fy": 0.45,
+   "label": "EXHIBIT A: THE PLAYLIST",
+   "section": "THE EVIDENCE",
+   "title": "Rockstar sent\nback his picks.",
+   "body": "They asked him to choose songs. His list came back with other ones added.",
+   "evidence": {
+    "head": "KERRY KING, RADIOACKTIVA",
+    "text": "\"I WOULD NEVER PICK THIS SONG.\""
+   }
+  },
+  {
+   "img": "Vice_City_22",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "EXHIBIT B: THE VETO",
+   "section": "THE TURN",
+   "title": "\"I hate this\nf*cking band.\"",
+   "body": "They went back and forth. Metallica, Black Sabbath and Linkin Park made it.",
+   "highlight": "He never said which bands he cut."
+  },
+  {
+   "img": "Vice_City_08",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "VERDICT: FANS SPLIT",
+   "section": "THE VERDICT",
+   "title": "Which band\nshould've\nmade it?",
+   "body": "Some fans say it's too 80s, with no Florida death metal like Obituary or Morbid Angel. Rockstar hasn't replied.",
+   "cta": "Send this to your metal friend and name the band below."
+  }
+ ]
+}
