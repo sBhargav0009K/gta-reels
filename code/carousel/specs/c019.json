@@ -1,0 +1,26 @@
+{
+ "case_no": "019",
+ "status": "Reported by press.",
+ "sources": "Sources: Notebookcheck, TechTimes, tbreak, GTA BOOM, 14 Dec 2026",
+ "slides": [
+  {"img": "Vice_City_17", "fx": 0.5, "fy": 0.5,
+   "label": "STATUS: REPORTED BY PRESS", "section": "THE CASE",
+   "title": "Finish Chapter 2.\nGet suspended.",
+   "body": "Some Xbox players lost social features for two days, just for playing the GTA 6 story."},
+  {"img": "Jason_Duval_04", "fx": 0.4, "fy": 0.3,
+   "label": "EXHIBIT A: THE ACHIEVEMENT", "section": "THE EVIDENCE",
+   "title": "The game swore.\nThey got the blame.",
+   "body": "Chapter 2 unlocks an achievement with a rude name. Xbox auto-posted it, and other players reported it.",
+   "evidence": {"head": "ACHIEVEMENT UNLOCKED", "text": "\"T**S A** DRUG MONEY\""}},
+  {"img": "Jason_and_Lucia_16", "fx": 0.4, "fy": 0.6,
+   "label": "EXHIBIT B: THE REPLY", "section": "THE TURN",
+   "title": "Xbox says it\ngot it wrong.",
+   "body": "It says accounts were \"incorrectly suspended by our systems\". A fix is out and suspensions are being removed.",
+   "highlight": "It hasn't said how many players were hit."},
+  {"img": "Vice_City_09", "fx": 0.5, "fy": 0.5,
+   "label": "VERDICT: CHECK THIS SETTING", "section": "THE FIX",
+   "title": "Stop the\nauto-post.",
+   "body": "Settings > Preferences > Activity feed. One guide says to untick \"Share achievements automatically\".",
+   "cta": "Send this to your Xbox friend who's still in Chapter 1."}
+ ]
+}
