@@ -1,0 +1,26 @@
+{
+ "case_no": "020",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: GamePro, Notebookcheck, PlayDay, Critical Hits, 14 Dec 2026",
+ "slides": [
+  {"img": "Mount_Kalaga_National_Park_01", "fx": 0.5, "fy": 0.4,
+   "label": "STATUS: PLAYER-REPORTED", "section": "THE CASE",
+   "title": "The heist\nthat stinks.",
+   "body": "Players are clearing out GTA 6 jewelry stores with a tractor full of manure."},
+  {"img": "Ambrosia_04", "fx": 0.5, "fy": 0.6,
+   "label": "EXHIBIT A: THE TOOL", "section": "THE EVIDENCE",
+   "title": "First, steal\na tractor.",
+   "body": "You want one towing a manure spreader. Guides point to the farmland north of Belville.",
+   "evidence": {"head": "IN THE WEAPON WHEEL", "text": "\"MANURE SPRAY\""}},
+  {"img": "Grassrivers_02", "fx": 0.5, "fy": 0.5,
+   "label": "EXHIBIT B: THE SMELL", "section": "THE TURN",
+   "title": "Spray the door.\nWatch them run.",
+   "body": "Park with the side nozzle facing the entrance. Customers, staff and even guards have been seen leaving.",
+   "highlight": "Some guards stay, or come back soon after."},
+  {"img": "Cal_Hampton_02", "fx": 0.5, "fy": 0.3,
+   "label": "VERDICT: TRY IT", "section": "THE PAYOFF",
+   "title": "An empty store.\nOne slow getaway.",
+   "body": "Deal with the alarm and cameras before you loot. Some players got no wanted level, but results may vary.",
+   "cta": "Send this to the friend with the worst heist plans."}
+ ]
+}
