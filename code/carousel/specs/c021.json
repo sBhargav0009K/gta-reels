@@ -1,0 +1,26 @@
+{
+ "case_no": "021",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: RockstarINTEL, Bloxodes, 14-15 Dec 2026. Ruins not pictured",
+ "slides": [
+  {"img": "Leonida_Keys_07", "fx": 0.5, "fy": 0.4,
+   "label": "STATUS: UNSOLVED", "section": "THE CASE",
+   "title": "Did players\nfind Atlantis?",
+   "body": "There are ruins at the bottom of the sea in GTA 6. And one way in that nobody has opened."},
+  {"img": "Leonida_Keys_04", "fx": 0.5, "fy": 0.5,
+   "label": "EXHIBIT A: THE DIVE", "section": "THE EVIDENCE",
+   "title": "Pillars. Steps.\nA giant stone ring.",
+   "body": "Divers found them in Leonida Bay, south of the Mariana County coast.",
+   "evidence": {"head": "THE ENTRANCE", "text": "\"Nobody has got through it yet.\""}},
+  {"img": "Leonida_Keys_01", "fx": 0.4, "fy": 0.4,
+   "label": "EXHIBIT B: THE RADIO", "section": "THE TURN",
+   "title": "The creepy radio\nvoice may fit.",
+   "body": "A secret voice in a GTA 6 radio song hints at a hidden city. YouTuber Strange Man followed its clues to the ruins.",
+   "highlight": "But not every clue matches this spot."},
+  {"img": "Leonida_Keys_07", "fx": 0.4, "fy": 0.28, "zoom": 2.0,
+   "label": "VERDICT: STILL SEALED", "section": "THE PAYOFF",
+   "title": "Go and try\nthe door.",
+   "body": "Take a boat and scuba gear. One guide puts it between Mile Zero Air Station and Gambit Bay. \"Atlantis\" is the fans' name.",
+   "cta": "Send this to the friend who'd dive in first."}
+ ]
+}
