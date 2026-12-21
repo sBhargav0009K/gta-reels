@@ -1,0 +1,26 @@
+{
+ "case_no": "022",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: Dexerto, TechWiser, Gfinity, 17-19 Dec 2026. Cave not pictured",
+ "slides": [
+  {"img": "Mount_Kalaga_National_Park_04", "fx": 0.5, "fy": 0.5,
+   "label": "STATUS: UNEXPLAINED", "section": "THE CASE",
+   "title": "Who was trapped\nin this cave?",
+   "body": "Players found a hidden camp inside a GTA 6 canyon. Someone had been counting the days."},
+  {"img": "Mount_Kalaga_National_Park_04", "fx": 0.88, "fy": 0.45, "zoom": 2.0,
+   "label": "EXHIBIT A: THE CAMP", "section": "THE EVIDENCE",
+   "title": "A dead campfire.\nAn abandoned bike.",
+   "body": "Tally marks are scratched on the wall. Nobody is home.",
+   "evidence": {"head": "ONE GUIDE'S COUNT", "text": "\"42 wall tally marks\""}},
+  {"img": "Port_Gellhorn_06", "fx": 0.5, "fy": 0.4,
+   "label": "EXHIBIT B: THE LIGHT", "section": "THE TURN",
+   "title": "A light flickers\nin the rock.",
+   "body": "It glows white and blue through a crack. No one has found a way to open it. Fans see Max's cave from Stranger Things 5.",
+   "highlight": "Rockstar hasn't confirmed the link."},
+  {"img": "Mount_Kalaga_National_Park_06", "fx": 0.75, "fy": 0.35, "zoom": 1.6,
+   "label": "VERDICT: GO AND LOOK", "section": "THE PAYOFF",
+   "title": "Find the gap\nin the rock.",
+   "body": "Go to Manifest Canyon, northeast of Port Gellhorn. Search the slope by the railway for a narrow gap. A purple Chrissie card is inside.",
+   "cta": "Send this to the friend who finished Stranger Things in a weekend."}
+ ]
+}
