@@ -39,7 +39,7 @@ while k < total:
     hat = np.diff(rng.normal(0, 1, L + 1)) * np.exp(-tt * 80)
     seg = mix[i0:i0 + L]; seg += (0.035 if step % 2 else 0.02) * hat[:len(seg)]
     k += beat / 2; step += 1
-for c in cuts:
+for c in (cuts if os.environ.get("SYNTH_SFX", "1") == "1" else []):   # off when real sfx (sfx.py) are mixed in
     L = int(0.4 * SR); i0 = max(0, int((c - 0.25) * SR)); tt = np.arange(L) / SR
     nz = np.convolve(rng.normal(0, 1, L), np.ones(10) / 10, mode="same")
     env = np.sin(np.pi * tt / tt[-1]) ** 2
@@ -47,7 +47,7 @@ for c in cuts:
 # impact at 0
 L = int(0.6 * SR); tt = np.arange(L) / SR
 hit = (np.sin(2 * np.pi * (40 + 80 * np.exp(-tt * 20)) * tt) * np.exp(-tt * 6) + 0.3 * rng.normal(0, 1, L) * np.exp(-tt * 18))
-mix[:L] += 0.6 * hit
+mix[:L] += (0.6 if os.environ.get("SYNTH_SFX", "1") == "1" else 0.0) * hit
 mix = np.tanh(mix * 1.5) / 1.5
 fade = np.minimum(1, (total - t) / 0.8)
 mix *= fade

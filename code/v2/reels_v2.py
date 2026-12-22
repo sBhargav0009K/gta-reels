@@ -345,9 +345,12 @@ REELS.update({
     "13B": dict(slug="free_supercar_five_photos", status="FREE IN GTA 6 #2", bpm=104, lines=[
         dict(say="Five photos. One free supercar.", big="5 photos =\n1 free supercar", img="Vice_City_09", fx=0.4),
         dict(say="Find the five ten-ten murals in Vice City.", key="murals", img="Vice_City_03", fx=0.5, tag=FP),
-        dict(say="Photo all five: a ninety-five Cheetah is yours.", key="Cheetah", img="Vice_City_24", fx=0.4),
-        dict(say="Garage code? One zero one zero.", key="code?", img="Vice_City_22", fx=0.5),
-        dict(say="Next: the mural everyone gets wrong.", big="Next: the mural\neveryone gets wrong", img="Vice_City_27", fx=0.5),
+        dict(say="Photo all five: a ninety-five Cheetah is yours.", key="Cheetah", img="Vice_City_24", fx=0.4,
+             sfx=[("shutter", "w0+0.00", -7), ("shutter", "w0+0.19", -8), ("shutter", "w0+0.38", -7), ("shutter", "w0+0.57", -8), ("shutter", "w0+0.76", -6),
+                  ("car_start", "w-2+0.05", -9, 1.9)]),
+        dict(say="Garage code? One zero one zero.", key="code?", img="Vice_City_22", fx=0.5,
+             sfx=[("beep", "w2", -9), ("beep", "w3", -9), ("beep", "w4", -9), ("beep", "w5", -9), ("garage_door", "w5+0.42", -10, 2.4)]),
+        dict(say="Mural five tricks everyone. It's on our page.", big="Mural 5 tricks\neveryone. See our page", img="Vice_City_27", fx=0.5),
     ]),
     "13C": dict(slug="the_mural_everyone_gets_wrong", status="FREE IN GTA 6 #3", bpm=104, lines=[
         dict(say="This photo won't count.", big="This photo\nwon't count", img="Vice_City_11", fx=0.4),

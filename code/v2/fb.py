@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import tts
+import sfx as sfxlib
 from reels_v2 import REELS
 
 W, H, FPS = 1080, 1920, 30
@@ -266,7 +267,8 @@ def build(rid, preview=False):
     for (st, a) in voice_parts:
         i0 = int(st * SR); v[i0:i0 + len(a)] += a[: max(0, n - i0)]
     mus_wav = os.path.join(out, "music.wav")
-    env = dict(os.environ, BPM=str(R.get("bpm", 100)), MOOD=R.get("mood", "drive"))
+    env = dict(os.environ, BPM=str(R.get("bpm", 100)), MOOD=R.get("mood", "drive"),
+               SYNTH_SFX="0" if R.get("sfx", True) else "1")
     subprocess.run([sys.executable, os.path.join(HERE, "music.py"), mus_wav, str(total), ",".join(f"{c:.2f}" for c in cuts)], check=True, env=env)
     with wave.open(mus_wav) as w:
         m = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32).reshape(-1, 2)[:, 0] / 32768
@@ -276,6 +278,10 @@ def build(rid, preview=False):
     duck = np.where(venv > 0.01, 0.22, 0.5)
     duck = np.convolve(duck, np.ones(4410) / 4410, mode="same")
     mix = v * 1.0 + m * duck
+    if R.get("sfx", True):   # real sound effects (see sfx.py); sfx=False on a reel keeps the old synth whooshes
+        fx, cues = sfxlib.render(R, timeline, n, v, SR)
+        mix = mix + fx
+        json.dump(cues, open(os.path.join(out, "sfx_cues.json"), "w"), indent=1)
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.9
     pre = os.path.join(out, "premix.wav")
     with wave.open(pre, "wb") as w:
@@ -358,7 +364,7 @@ def build(rid, preview=False):
         return
     ff.stdin.close(); ff.wait()
     final = os.path.join(HERE, "out", f"try_this_gta6_{rid}_{R['slug']}_V2.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", pre, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", pre, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,alimiter=limit=0.7:level=false:attack=2:release=60", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", final], check=True)
     # cover = frame at 0.4 s (hook fully visible)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.4", "-i", final, "-frames:v", "1", "-q:v", "2",
