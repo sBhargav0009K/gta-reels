@@ -1,0 +1,26 @@
+{
+ "case_no": "023",
+ "status": "Player-reported. Not confirmed by Rockstar.",
+ "sources": "Sources: Gaming Deputy, Patchcrazy, EZG, 7-10 Dec 2026",
+ "slides": [
+  {"img": "Jason_and_Lucia_03", "fx": 0.5, "fy": 0.45,
+   "label": "STATUS: UNSOLVED", "section": "THE CASE",
+   "title": "A stranger knows\nJason's past.",
+   "body": "Players found a phone call in GTA 6 nobody expected. The caller knows exactly who you are."},
+  {"img": "Mount_Kalaga_National_Park_02", "fx": 1.0, "fy": 0.62, "zoom": 3.0,
+   "label": "EXHIBIT A: THE CALL", "section": "THE EVIDENCE",
+   "title": "A locked tower.\nAn unknown number.",
+   "body": "Go to the tower above Manifest Canyon. The door won't open. Then your phone rings.",
+   "evidence": {"head": "WHAT THE CALLER KNOWS", "text": "Jason's military past. Lucia's son, Tomas."}},
+  {"img": "Ambrosia_02", "fx": 0.35, "fy": 0.6, "zoom": 1.3,
+   "label": "EXHIBIT B: THE FILES", "section": "THE TURN",
+   "title": "Someone was\nwatching them.",
+   "body": "Come back days later and the door is open. A computer holds records on Jason and Lucia, plus a garage code: 6156.",
+   "highlight": "The trail leads to a woman named Nancy."},
+  {"img": "Ambrosia_02", "fx": 0.6, "fy": 0.7, "zoom": 2.2,
+   "label": "VERDICT: OPEN CASE", "section": "THE PAYOFF",
+   "title": "Nancy is dead.\nHer code isn't.",
+   "body": "Her phone video says she collected phone data for cash. Her Canis Crawler is in the garage. A note says 7522. Nobody knows what it opens.",
+   "cta": "Send this to the friend who solves every puzzle."}
+ ]
+}
